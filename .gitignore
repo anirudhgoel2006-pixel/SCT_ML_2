@@ -1,0 +1,25 @@
+# Python cache files
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Generated output files
+clustered_customers.csv
+
+# System files
+.DS_Store
+Thumbs.db
